@@ -1,4 +1,4 @@
-```python
+
 """
 Application web Streamlit pour l'analyse de marchés (Forex & Indices synthétiques)
 et la génération de signaux binaires CALL/PUT via LightGBM + critère de Kelly.
@@ -401,4 +401,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-```
+
